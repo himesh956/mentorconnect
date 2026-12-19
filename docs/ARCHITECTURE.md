@@ -5,3 +5,4 @@ Full-stack student-mentor matching and guidance platform.
 - src/server/db: Database connection and models
 - src/server/middleware: Auth and request validation
 - src/server/routes: REST API route handlers
+- src/server/services: Business logic and matching services
