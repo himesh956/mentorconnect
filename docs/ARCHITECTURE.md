@@ -13,3 +13,4 @@ Full-stack student-mentor matching and guidance platform.
 - src/App.tsx: Main application layout and routing
 - src/main.tsx: React root initialization
 - src/types: Shared TypeScript types for mentors and mentees
+- src/index.css: Global stylesheet and theme variables
