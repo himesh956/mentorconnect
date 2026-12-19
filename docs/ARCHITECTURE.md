@@ -7,3 +7,4 @@ Full-stack student-mentor matching and guidance platform.
 - src/server/routes: REST API route handlers
 - src/server/services: Business logic and matching services
 - src/server/sockets: Real-time chat and session sockets
+- src/server/seed.ts: Database seeding runner
