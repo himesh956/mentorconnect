@@ -2,3 +2,4 @@
 ## Authentication
 - POST /api/auth/register: Student and mentor signup
 - POST /api/auth/login: User login and session token
+## Mentors & Matching
