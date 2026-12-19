@@ -3,3 +3,4 @@ Full-stack student-mentor matching and guidance platform.
 ## Backend Structure (src/server)
 - server.ts: Express and Socket.IO entry point
 - src/server/db: Database connection and models
+- src/server/middleware: Auth and request validation
