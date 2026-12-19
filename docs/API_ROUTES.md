@@ -6,3 +6,4 @@
 - GET /api/mentors: List and filter available mentors
 - GET /api/mentors/:id: Fetch mentor profile details
 - POST /api/sessions/book: Request mentorship session
+- GET /api/sessions: View upcoming mentorship sessions
