@@ -4,3 +4,4 @@
 - POST /api/auth/login: User login and session token
 ## Mentors & Matching
 - GET /api/mentors: List and filter available mentors
+- GET /api/mentors/:id: Fetch mentor profile details
