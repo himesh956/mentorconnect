@@ -8,3 +8,4 @@ Full-stack student-mentor matching and guidance platform.
 - src/server/services: Business logic and matching services
 - src/server/sockets: Real-time chat and session sockets
 - src/server/seed.ts: Database seeding runner
+- src/server/seedData.ts: Sample mentors and student profiles
