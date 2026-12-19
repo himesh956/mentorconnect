@@ -10,3 +10,4 @@ Full-stack student-mentor matching and guidance platform.
 - src/server/seed.ts: Database seeding runner
 - src/server/seedData.ts: Sample mentors and student profiles
 ## Frontend Structure (src)
+- src/App.tsx: Main application layout and routing
